@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans 
+       http://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context 
+       http://www.springframework.org/schema/context/spring-context.xsd">
+       <bean id="myOrder" class="springcore.Order">
+       <constructor-arg value="1"></constructor-arg>
+       <constructor-arg value="3400.9"></constructor-arg>
+       <constructor-arg value="23-11-2001"></constructor-arg>
+       <constructor-arg>
+       <map>
+       <entry key="1" value="101"></entry>
+       <entry key="2" value="102"></entry>
+       <entry key="3" value="103"></entry>
+       </map>
+       </constructor-arg>
+       <constructor-arg>
+       <map>
+       <entry key="4" value="laptop"></entry>
+       <entry key="5" value="Mobile"></entry>
+       <entry key="6" value="Google"></entry>
+       <entry key="7" value="Tv"></entry>
+       </map>
+       </constructor-arg>
+       </bean>
+       </beans>
